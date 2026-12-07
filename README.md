@@ -8,7 +8,25 @@ CriticDeck brings **Metacritic critic scores directly into Steam Deck library pa
 
 This update fixes game-page crashes on newer Steam builds, adds four selectable layouts and controller-friendly settings, and improves title matching and platform-specific score details.
 
-![CriticDeck preview](https://images.steamusercontent.com/ugc/11829666759259447490/8A89CBB1DDBE6C73BF2AEB44E3825758299D6E04/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+## Layout screenshots
+
+Choose from four layouts, shown here on the UFO 50 game page.
+
+### Default card
+
+![CriticDeck Default card layout on the UFO 50 game page](docs/screenshots/ufo50-card.png)
+
+### Modern
+
+![CriticDeck Modern layout on the UFO 50 game page](docs/screenshots/ufo50-modern.png)
+
+### Modern Compact
+
+![CriticDeck Modern Compact layout on the UFO 50 game page](docs/screenshots/ufo50-modern-compact.png)
+
+### Minimal
+
+![CriticDeck Minimal layout on the UFO 50 game page](docs/screenshots/ufo50-minimal.png)
 
 <a href='https://ko-fi.com/U6U516PSAI' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi5.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
 
