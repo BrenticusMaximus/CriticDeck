@@ -19,7 +19,7 @@ jobs:
       - name: Setup pnpm
         uses: pnpm/action-setup@v4
         with:
-          version: 11.9.0
+          version: 9.15.9
 
       - name: Setup Node
         uses: actions/setup-node@v4
@@ -37,7 +37,7 @@ jobs:
         run: |
           mkdir -p release/CriticDeck
           cp -r dist release/CriticDeck/
-          cp main.py package.json plugin.json README.md release/CriticDeck/
+          cp main.py package.json plugin.json README.md LICENSE CHANGELOG.md release/CriticDeck/
           cd release
           # Stable, non-versioned filename for releases/latest/download/CriticDeck.zip
           zip -r CriticDeck.zip CriticDeck
@@ -50,4 +50,5 @@ jobs:
           files: |
             release/CriticDeck.zip
             release/CriticDeck-${{ github.ref_name }}.zip
-          generate_release_notes: true
+          body_path: RELEASE_NOTES.md
+          generate_release_notes: false

@@ -4,7 +4,9 @@ CriticDeck brings **Metacritic critic scores directly into Steam Deck library pa
 
 <a href="https://discord.gg/Smh4K5Ad">For support, suggestions, etc. please visit my Discord</a>.
 
-**Latest update (v1.0.1):** Fixed incorrect title matching and switched score detail retrieval to stable Metacritic stats endpoints for more accurate meta and user scores.
+**Latest stable release: [CriticDeck v1.1.1](https://github.com/BrenticusMaximus/CriticDeck/releases/tag/v1.1.1)** — [Download CriticDeck-v1.1.1.zip](https://github.com/BrenticusMaximus/CriticDeck/releases/download/v1.1.1/CriticDeck-v1.1.1.zip).
+
+This update fixes game-page crashes on newer Steam builds, adds four selectable layouts and controller-friendly settings, and improves title matching and platform-specific score details.
 
 ![CriticDeck preview](https://images.steamusercontent.com/ugc/11829666759259447490/8A89CBB1DDBE6C73BF2AEB44E3825758299D6E04/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 
@@ -19,7 +21,11 @@ CriticDeck is a Decky Loader plugin that patches Steam library routes and overla
 - Injects a Metacritic score badge into Steam Deck library app/detail pages.
 - Opens the game's Metacritic page directly from the badge.
 - Uses a backend proxy flow to fetch score data without requiring manual API setup.
-- Includes v1.0.1 score accuracy fixes for title matching and user/critic score retrieval.
+- Choose Default card, Modern, Modern Compact, or Minimal layouts and six badge positions.
+- Change settings live using Steam Deck controls.
+- Choose English or Brazilian Portuguese, or detect the system language automatically.
+- Set score caching from 1–30 days or clear cached scores manually.
+- Filters tools and unrelated apps while retaining supported non-Steam game shortcuts.
 - Built specifically for Decky Loader + Gaming Mode UX.
 
 ## How It Works
@@ -43,10 +49,10 @@ platform resolution, and the critic/user score and sentiment fallbacks actually 
 
 ## Installation
 
-1. Download the latest ZIP release from the repository releases page.
+1. Download [CriticDeck-v1.1.1.zip](https://github.com/BrenticusMaximus/CriticDeck/releases/download/v1.1.1/CriticDeck-v1.1.1.zip) and leave it zipped. Do not use GitHub’s source-code archives.
 2. Transfer the ZIP file to your Steam Deck.
 3. Open Decky settings on Steam Deck.
-4. Go to Developer.
+4. Enable Developer Mode under General if needed, then go to Developer.
 5. Select Install Plugin from ZIP file.
 
 ## Usage
@@ -57,3 +63,19 @@ platform resolution, and the critic/user score and sentiment fallbacks actually 
 4. Tap the badge to open the full Metacritic critic page.
 
 <a href='https://ko-fi.com/U6U516PSAI' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi5.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
+
+## Release Updates
+
+## December 7, 2026 Update (v1.1.1)
+
+- Fixed game-details crashes after Steam UI updates by removing the fragile router lookup.
+- Added Default card, Modern, Modern Compact, and Minimal layouts, with clean live switching.
+- Made settings controller-friendly and reactive; added six banner-relative badge positions.
+- Added English and Brazilian Portuguese localization with automatic language detection.
+- Added configurable 1–30 day caching (default 7 days) and a clear-cache action.
+- Improved platform fallback for console-only games, corrected critic review counts, and disclosed user-score platform differences.
+- Improved title matching and hid badges for tools and unrelated apps. Matched games with too few reviews show “Not Enough Reviews.”
+- Added automated release packaging and fresh build timestamps.
+- Built and type-checked the combined version, checked live Metacritic lookups and title-matching regressions, and loaded it through Decky on a Steam Deck. The maintainer tested the preview and confirmed it looked good.
+
+Thanks to [btd1337](https://github.com/btd1337) for PRs [#1–#13](https://github.com/BrenticusMaximus/CriticDeck/pulls?q=is%3Apr+author%3Abtd1337), which form this release. See [CHANGELOG.md](CHANGELOG.md) for release history.
